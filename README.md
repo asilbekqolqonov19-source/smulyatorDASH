@@ -1,1 +1,1 @@
-# smulyatorDASH
+# salom qizaloq
